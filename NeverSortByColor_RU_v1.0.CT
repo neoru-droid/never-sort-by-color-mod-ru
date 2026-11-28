@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CheatTable CheatEngineTableVersion="45">
+  <CheatEntries>
+    <CheatEntry>
+      <ID>0</ID>
+      <Description>"Добавить +100 000 йен (разово)"</Description>
+      <VariableType>Auto Assembler Script</VariableType>
+      <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+local function nsbc_mono()
+  if monoIL2CPPSymbolEnum == nil then monoIL2CPPSymbolEnum = function() end end
+  local pid = getOpenedProcessID()
+  if pid == 0 then error("Подключитесь к процессу Never Sort By Color.exe") end
+  if _G._nsbc_pid ~= pid then
+    local ok = pcall(LaunchMonoDataCollector)
+    if ok then _G._nsbc_pid = pid end
+  end
+end
+local function nsbc_inst(cls_name)
+  nsbc_mono()
+  local k = mono_findClass("", cls_name)
+  if not k or k == 0 then return nil, nil end
+  local list = mono_class_findInstancesOfClassListOnly(nil, k) or {}
+  for _, inst in ipairs(list) do
+    if inst and inst ~= 0 then return inst, k end
+  end
+  return nil, k
+end
+local function nsbc_off(k, fname)
+  if not k or k == 0 then return nil end
+  local fields = mono_class_enumFields(k) or {}
+  for _, f in ipairs(fields) do
+    if f and f.name == fname then return f.offset end
+  end
+  return nil
+end
+_G._nsbc_inst = nsbc_inst
+_G._nsbc_off = nsbc_off
+local pp, pk = nsbc_inst("PlayerProgress")
+if not pp then error("Сначала загрузите мастерскую") end
+local om = nsbc_off(pk, "money")
+if not om then error("Поле money не найдено") end
+local nextVal = (readFloat(pp + om) or 0.0) + 100000.0
+writeFloat(pp + om, nextVal)
+local hud, hk = nsbc_inst("ProgressStatusReadout")
+if hud and hk then
+  local od = nsbc_off(hk, "displayedMoney")
+  local ot = nsbc_off(hk, "moneyTarget")
+  local oc = nsbc_off(hk, "moneyCounting")
+  if od then writeFloat(hud + od, nextVal) end
+  if ot then writeFloat(hud + ot, nextVal) end
+  if oc then writeBytes(hud + oc, 1) end
+end
+local rec = memrec
+if createTimer and rec then
+  local tm = createTimer(nil)
+  tm.Interval = 200
+  tm.OnTimer = function(t) t.destroy(); if rec then rec.Active = false end end
+end
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+{$asm}
+</AssemblerScript>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>1</ID>
+      <Description>"Вместимость рук (200 деталей)"</Description>
+      <VariableType>Auto Assembler Script</VariableType>
+      <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+local function nsbc_mono()
+  if monoIL2CPPSymbolEnum == nil then monoIL2CPPSymbolEnum = function() end end
+  local pid = getOpenedProcessID()
+  if pid == 0 then error("Подключитесь к процессу Never Sort By Color.exe") end
+  if _G._nsbc_pid ~= pid then
+    local ok = pcall(LaunchMonoDataCollector)
+    if ok then _G._nsbc_pid = pid end
+  end
+end
+local function nsbc_inst(cls_name)
+  nsbc_mono()
+  local k = mono_findClass("", cls_name)
+  if not k or k == 0 then return nil, nil end
+  local list = mono_class_findInstancesOfClassListOnly(nil, k) or {}
+  for _, inst in ipairs(list) do
+    if inst and inst ~= 0 then return inst, k end
+  end
+  return nil, k
+end
+local function nsbc_off(k, fname)
+  if not k or k == 0 then return nil end
+  local fields = mono_class_enumFields(k) or {}
+  for _, f in ipairs(fields) do
+    if f and f.name == fname then return f.offset end
+  end
+  return nil
+end
+_G._nsbc_inst = nsbc_inst
+_G._nsbc_off = nsbc_off
+local ph, hk = nsbc_inst("PlayerHand")
+if not ph then error("Сначала загрузите мастерскую") end
+local ol = nsbc_off(hk, "partLimit")
+if not ol then error("Поле partLimit не найдено") end
+if _G._nsbc_orig_hand == nil then
+  _G._nsbc_orig_hand = readInteger(ph + ol) or 16
+end
+writeInteger(ph + ol, 200)
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+if _G._nsbc_inst and _G._nsbc_off and _G._nsbc_orig_hand ~= nil then
+  local ph, hk = _G._nsbc_inst("PlayerHand")
+  if ph and hk then
+    local ol = _G._nsbc_off(hk, "partLimit")
+    if ol then writeInteger(ph + ol, _G._nsbc_orig_hand) end
+  end
+  _G._nsbc_orig_hand = nil
+end
+{$asm}
+</AssemblerScript>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>2</ID>
+      <Description>"Дальность захвата деталей x2.5"</Description>
+      <VariableType>Auto Assembler Script</VariableType>
+      <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+local function nsbc_mono()
+  if monoIL2CPPSymbolEnum == nil then monoIL2CPPSymbolEnum = function() end end
+  local pid = getOpenedProcessID()
+  if pid == 0 then error("Подключитесь к процессу Never Sort By Color.exe") end
+  if _G._nsbc_pid ~= pid then
+    local ok = pcall(LaunchMonoDataCollector)
+    if ok then _G._nsbc_pid = pid end
+  end
+end
+local function nsbc_inst(cls_name)
+  nsbc_mono()
+  local k = mono_findClass("", cls_name)
+  if not k or k == 0 then return nil, nil end
+  local list = mono_class_findInstancesOfClassListOnly(nil, k) or {}
+  for _, inst in ipairs(list) do
+    if inst and inst ~= 0 then return inst, k end
+  end
+  return nil, k
+end
+local function nsbc_off(k, fname)
+  if not k or k == 0 then return nil end
+  local fields = mono_class_enumFields(k) or {}
+  for _, f in ipairs(fields) do
+    if f and f.name == fname then return f.offset end
+  end
+  return nil
+end
+_G._nsbc_inst = nsbc_inst
+_G._nsbc_off = nsbc_off
+local pl, pk = nsbc_inst("Player")
+if not pl then error("Сначала загрузите мастерскую") end
+local orh = nsbc_off(pk, "reach")
+if not orh then error("Поле reach не найдено") end
+if _G._nsbc_orig_reach == nil then
+  _G._nsbc_orig_reach = readFloat(pl + orh) or 3.0
+end
+writeFloat(pl + orh, _G._nsbc_orig_reach * 2.5)
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+if _G._nsbc_inst and _G._nsbc_off and _G._nsbc_orig_reach ~= nil then
+  local pl, pk = _G._nsbc_inst("Player")
+  if pl and pk then
+    local orh = _G._nsbc_off(pk, "reach")
+    if orh then writeFloat(pl + orh, _G._nsbc_orig_reach) end
+  end
+  _G._nsbc_orig_reach = nil
+end
+{$asm}
+</AssemblerScript>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>3</ID>
+      <Description>"Скорость движения и полёта x1.8"</Description>
+      <VariableType>Auto Assembler Script</VariableType>
+      <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+local function nsbc_mono()
+  if monoIL2CPPSymbolEnum == nil then monoIL2CPPSymbolEnum = function() end end
+  local pid = getOpenedProcessID()
+  if pid == 0 then error("Подключитесь к процессу Never Sort By Color.exe") end
+  if _G._nsbc_pid ~= pid then
+    local ok = pcall(LaunchMonoDataCollector)
+    if ok then _G._nsbc_pid = pid end
+  end
+end
+local function nsbc_inst(cls_name)
+  nsbc_mono()
+  local k = mono_findClass("", cls_name)
+  if not k or k == 0 then return nil, nil end
+  local list = mono_class_findInstancesOfClassListOnly(nil, k) or {}
+  for _, inst in ipairs(list) do
+    if inst and inst ~= 0 then return inst, k end
+  end
+  return nil, k
+end
+local function nsbc_off(k, fname)
+  if not k or k == 0 then return nil end
+  local fields = mono_class_enumFields(k) or {}
+  for _, f in ipairs(fields) do
+    if f and f.name == fname then return f.offset end
+  end
+  return nil
+end
+_G._nsbc_inst = nsbc_inst
+_G._nsbc_off = nsbc_off
+local fpc, fk = nsbc_inst("FirstPersonController")
+if not fpc then error("Сначала загрузите мастерскую") end
+local names = {"MoveSpeed", "SprintSpeed", "WalkingMoveSpeed", "WalkingSprintSpeed"}
+_G._nsbc_orig_spd = _G._nsbc_orig_spd or {}
+for _, nm in ipairs(names) do
+  local off = nsbc_off(fk, nm)
+  if off then
+    if _G._nsbc_orig_spd[nm] == nil then
+      _G._nsbc_orig_spd[nm] = readFloat(fpc + off)
+    end
+    if _G._nsbc_orig_spd[nm] and _G._nsbc_orig_spd[nm] &gt; 0.05 then
+      writeFloat(fpc + off, _G._nsbc_orig_spd[nm] * 1.8)
+    end
+  end
+end
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+if _G._nsbc_inst and _G._nsbc_off and _G._nsbc_orig_spd then
+  local fpc, fk = _G._nsbc_inst("FirstPersonController")
+  if fpc and fk then
+    for nm, val in pairs(_G._nsbc_orig_spd) do
+      local off = _G._nsbc_off(fk, nm)
+      if off and val then writeFloat(fpc + off, val) end
+    end
+  end
+  _G._nsbc_orig_spd = nil
+end
+{$asm}
+</AssemblerScript>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>4</ID>
+      <Description>"Быстрый темп сбора и броска деталей"</Description>
+      <VariableType>Auto Assembler Script</VariableType>
+      <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+local function nsbc_mono()
+  if monoIL2CPPSymbolEnum == nil then monoIL2CPPSymbolEnum = function() end end
+  local pid = getOpenedProcessID()
+  if pid == 0 then error("Подключитесь к процессу Never Sort By Color.exe") end
+  if _G._nsbc_pid ~= pid then
+    local ok = pcall(LaunchMonoDataCollector)
+    if ok then _G._nsbc_pid = pid end
+  end
+end
+local function nsbc_inst(cls_name)
+  nsbc_mono()
+  local k = mono_findClass("", cls_name)
+  if not k or k == 0 then return nil, nil end
+  local list = mono_class_findInstancesOfClassListOnly(nil, k) or {}
+  for _, inst in ipairs(list) do
+    if inst and inst ~= 0 then return inst, k end
+  end
+  return nil, k
+end
+local function nsbc_off(k, fname)
+  if not k or k == 0 then return nil end
+  local fields = mono_class_enumFields(k) or {}
+  for _, f in ipairs(fields) do
+    if f and f.name == fname then return f.offset end
+  end
+  return nil
+end
+_G._nsbc_inst = nsbc_inst
+_G._nsbc_off = nsbc_off
+local pl, pk = nsbc_inst("Player")
+if not pl then error("Сначала загрузите мастерскую") end
+local od = nsbc_off(pk, "digInterval")
+local ot = nsbc_off(pk, "tossInterval")
+if od then
+  if _G._nsbc_orig_dig == nil then _G._nsbc_orig_dig = readFloat(pl + od) or 0.15 end
+  writeFloat(pl + od, 0.025)
+end
+if ot then
+  if _G._nsbc_orig_toss == nil then _G._nsbc_orig_toss = readFloat(pl + ot) or 0.15 end
+  writeFloat(pl + ot, 0.025)
+end
+{$asm}
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+if _G._nsbc_inst and _G._nsbc_off then
+  local pl, pk = _G._nsbc_inst("Player")
+  if pl and pk then
+    local od = _G._nsbc_off(pk, "digInterval")
+    local ot = _G._nsbc_off(pk, "tossInterval")
+    if od and _G._nsbc_orig_dig ~= nil then writeFloat(pl + od, _G._nsbc_orig_dig) end
+    if ot and _G._nsbc_orig_toss ~= nil then writeFloat(pl + ot, _G._nsbc_orig_toss) end
+  end
+  _G._nsbc_orig_dig = nil
+  _G._nsbc_orig_toss = nil
+end
+{$asm}
+</AssemblerScript>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>5</ID>
+      <Description>"[Открыть в браузере] Окно в игре (автосортировка волны, навыки без отката, сборка MOC и укладка ящиков, шкафы и Steam Deck / macOS)"</Description>
+      <Color>005B9A</Color>
+      <VariableType>Auto Assembler Script</VariableType>
+      <AssemblerScript>[ENABLE]
+{$lua}
+if syntaxcheck then return end
+shellExecute("https://neoru-droid.github.io/games/never-sort-by-color/?utm_source=ct_table&amp;utm_campaign=never_sort_by_color")
+local rec = memrec
+if createTimer and rec then
+  local t = createTimer(nil)
+  t.Interval = 150
+  t.OnTimer = function(tm)
+    tm.destroy()
+    if rec then rec.Active = false end
+  end
+end
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+</AssemblerScript>
+    </CheatEntry>
+  </CheatEntries>
+  <UserdefinedSymbols />
+</CheatTable>
