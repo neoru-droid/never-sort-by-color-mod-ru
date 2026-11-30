@@ -1,5 +1,7 @@
 # Never Sort By Color - «Органайзер ящиков» (мод-меню на русском + .CT + сохранение)
 
+**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/never-sort-by-color/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/da45b6f7-8970-4a88-a992-47f2f36079d8)**
+
 Набор для одиночной игры **Never Sort By Color** (Никогда не сортируй по цвету, проверено на патче `1.0.8491`):
 
 ![Never Sort By Color - Органайзер ящиков](docs/screenshots/cover_wide.png)
