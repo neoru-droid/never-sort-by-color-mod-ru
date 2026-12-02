@@ -1,3 +1,37 @@
+<!-- NEORU_EN_START -->
+[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/never-sort-by-color/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/da45b6f7-8970-4a88-a992-47f2f36079d8)
+
+# Never Sort By Color - Mod Menu & Cheat Engine Table (.CT)
+
+Bin Organizer mod menu (auto-sort 120 bricks, zero skill cooldowns, MOC build, 3 presets), 5-entry .CT table, and starter save for Win, Deck, and macOS.
+
+Interface: RU (EN update planned)
+
+## Features
+
+- Bin Organizer: auto-sort waves up to 120 pieces into labeled bins with yen payout, zero cooldowns (Magnet, Eye, Locator), MOC assembly, and bin stacking
+- +10,000 / +100,000 yen, 1.0x-3.0x speed, 1.0x-4.0x reach, up to 500 hand capacity, Cabinet 64, Katamari ball, 3 presets, saved config, Steam Deck (L3 + R3), and macOS
+- NeverSortByColor_RU_v1.0.CT table (5 core entries) and starter save (250,000 yen, all skills maxed, Cabinet 64, Katamari ball, and clean Pile)
+
+## Install
+
+1. Download the latest archive from Releases or Boosty and extract the full folder.
+2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+
+VirusTotal: [3/66](https://www.virustotal.com/gui/file/5e3a53d80da0bc9d0e0b72c2248c7ab49817f8c2c19d2a3faee7f33be76b7b0a) (`NeverSortByColor-Trainer-RU-v1.0.zip`)
+
+## Links
+
+- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/never-sort-by-color/)
+- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/da45b6f7-8970-4a88-a992-47f2f36079d8)
+- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
+- [All games catalog](https://neoru-droid.github.io/en/)
+<!-- NEORU_EN_END -->
+
+---
+
+<a id="ru"></a>
+
 # Never Sort By Color - «Органайзер ящиков» (мод-меню на русском + .CT + сохранение)
 
 **[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/never-sort-by-color/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/da45b6f7-8970-4a88-a992-47f2f36079d8)**
