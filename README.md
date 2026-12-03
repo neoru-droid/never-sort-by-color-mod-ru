@@ -16,14 +16,14 @@ Interface: RU (EN update planned)
 ## Install
 
 1. Download the latest archive from Releases or Boosty and extract the full folder.
-2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+2. On Windows extract and use `NeverSortByColor-Trainer.bat` (0 `.exe`); on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
-VirusTotal: [3/66](https://www.virustotal.com/gui/file/5e3a53d80da0bc9d0e0b72c2248c7ab49817f8c2c19d2a3faee7f33be76b7b0a) (`NeverSortByColor-Trainer-RU-v1.0.zip`)
+VirusTotal: [0/67](https://www.virustotal.com/gui/file/57e15e7f85f0ee822d2deeb67c67c9f15afb7f200bc6fe4101d3d18a5f392ec4) (`NeverSortByColor-ModMenu-RU-v1.1.zip`)
 
 ## Links
 
 - [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/never-sort-by-color/)
-- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/da45b6f7-8970-4a88-a992-47f2f36079d8)
+- [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/da45b6f7-8970-4a88-a992-47f2f36079d8)
 - [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
@@ -63,7 +63,7 @@ VirusTotal: [3/66](https://www.virustotal.com/gui/file/5e3a53d80da0bc9d0e0b72c22
 
 ## Установка
 
-- **Windows:** закройте игру, распакуйте `NeverSortByColor-Trainer-RU-v1.0.zip` и запустите `NeverSortByColor-Trainer-Setup.exe`. Для удаления запустите установщик снова и нажмите «Удалить мод-меню».
+- **Windows:** закройте игру, распакуйте `NeverSortByColor-Trainer-RU-v1.0.zip` и запустите `NeverSortByColor-Trainer.bat (0 .exe)`. Для удаления запустите установщик снова и нажмите «Удалить мод-меню».
 - **Steam Deck / Linux:** распакуйте архив и выполните `sh install-steamdeck.sh`.
 - **macOS:** распакуйте архив и запустите `install-macos.command`.
 - **Сохранение:** скопируйте `save_1.nsbc` в `Документы\My Games\Never Sort By Color\` (Windows), `~/.config/unity3d/Legend Studio/Never Sort By Color/` (Steam Deck / Linux) или `~/Library/Application Support/Legend Studio/Never Sort By Color/` (macOS) и выберите слот через «Продолжить» или «Загрузить».
