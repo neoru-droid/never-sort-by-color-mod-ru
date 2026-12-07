@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/never-sort-by-color/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/da45b6f7-8970-4a88-a992-47f2f36079d8)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/never-sort-by-color/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/da45b6f7-8970-4a88-a992-47f2f36079d8)
 
 # Never Sort By Color - Mod Menu & Cheat Engine Table (.CT)
 
@@ -30,7 +30,7 @@ VirusTotal: [0/67](https://www.virustotal.com/gui/file/57e15e7f85f0ee822d2deeb67
 
 ---
 
-<a id="ru"></a>
+<a id="user-content-ru"></a>
 
 # Never Sort By Color - «Органайзер ящиков» (мод-меню на русском + .CT + сохранение)
 
@@ -43,7 +43,7 @@ VirusTotal: [0/67](https://www.virustotal.com/gui/file/57e15e7f85f0ee822d2deeb67
 ## Скачать
 
 - **Таблица Cheat Engine (`NeverSortByColor-CheatTable-RU-v1.0.zip`) и стартовое сохранение (`NeverSortByColor-Save-RU-v1.0.zip`)** - открыты сразу в [GitHub Releases v1.0.0](https://github.com/neoru-droid/never-sort-by-color-mod-ru/releases/tag/v1.0.0).
-- **Полное внутриигровое мод-меню «Органайзер ящиков» (`NeverSortByColor-Trainer-RU-v1.0.zip`, Windows + Steam Deck / Linux + macOS)** - доступно в 7-дневном раннем доступе на [Boosty](https://boosty.to/cd_tixo/posts/da45b6f7-8970-4a88-a992-47f2f36079d8) (подписка `120 ₽` в первый месяц открывает все новинки сразу, дешевле разовой покупки поста за `150 ₽`) и автоматически откроется в этом релизе **5 декабря 2026**.
+- **Полное внутриигровое мод-меню «Органайзер ящиков» (`NeverSortByColor-Trainer-RU-v1.0.zip`, Windows + Steam Deck / Linux + macOS)** - открыто в [GitHub Releases](https://github.com/neoru-droid/never-sort-by-color-mod-ru/releases) и на [Boosty](https://boosty.to/cd_tixo/posts/da45b6f7-8970-4a88-a992-47f2f36079d8).
 
 ## Что внутри
 
@@ -71,6 +71,6 @@ VirusTotal: [0/67](https://www.virustotal.com/gui/file/57e15e7f85f0ee822d2deeb67
 ## Ссылки
 
 - Страница игры в каталоге: https://neoru-droid.github.io/games/never-sort-by-color/
-- Полный выпуск на Boosty (ранний доступ 7 дней и заказ своей игры `350 / 750 ₽`): https://boosty.to/cd_tixo/posts/da45b6f7-8970-4a88-a992-47f2f36079d8
+- Зеркало и обновления на Boosty: https://boosty.to/cd_tixo/posts/da45b6f7-8970-4a88-a992-47f2f36079d8
 - Все переводы и моды с поиском: https://neoru-droid.github.io/
 - Telegram (анонсы и фиксы под патчи): https://t.me/neoru_droid
