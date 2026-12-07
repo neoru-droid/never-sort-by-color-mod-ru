@@ -1,9 +1,13 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/never-sort-by-color/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/da45b6f7-8970-4a88-a992-47f2f36079d8)
+[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.github.io/games/never-sort-by-color/)
 
 # Never Sort By Color - Mod Menu & Cheat Engine Table (.CT)
 
 Bin Organizer mod menu (auto-sort 120 bricks, zero skill cooldowns, MOC build, 3 presets), 5-entry .CT table, and starter save for Win, Deck, and macOS.
+
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/games/never-sort-by-color/)**
+
+Mirror: [GitHub Releases](https://github.com/neoru-droid/never-sort-by-color-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/da45b6f7-8970-4a88-a992-47f2f36079d8)
 
 Interface: RU (EN update planned)
 
@@ -15,16 +19,15 @@ Interface: RU (EN update planned)
 
 ## Install
 
-1. Download the latest archive from Releases or Boosty and extract the full folder.
-2. On Windows extract and use `NeverSortByColor-Trainer.bat` (0 `.exe`); on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+1. Download the latest archive from the Showcase page (or the GitHub Releases mirror) and extract the full folder.
+2. On Windows extract and use `NeverSortByColor-Trainer.bat`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
 VirusTotal: [0/67](https://www.virustotal.com/gui/file/57e15e7f85f0ee822d2deeb67c67c9f15afb7f200bc6fe4101d3d18a5f392ec4) (`NeverSortByColor-ModMenu-RU-v1.1.zip`)
 
 ## Links
 
-- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/never-sort-by-color/)
+- [Showcase (demo & screenshots)](https://neoru-droid.github.io/games/never-sort-by-color/)
 - [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/da45b6f7-8970-4a88-a992-47f2f36079d8)
-- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
 
@@ -34,16 +37,19 @@ VirusTotal: [0/67](https://www.virustotal.com/gui/file/57e15e7f85f0ee822d2deeb67
 
 # Never Sort By Color - «Органайзер ящиков» (мод-меню на русском + .CT + сохранение)
 
-**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/never-sort-by-color/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/da45b6f7-8970-4a88-a992-47f2f36079d8)**
-
 Набор для одиночной игры **Never Sort By Color** (Никогда не сортируй по цвету, проверено на патче `1.0.8491`):
+
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/never-sort-by-color/)**
+
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/never-sort-by-color-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/da45b6f7-8970-4a88-a992-47f2f36079d8) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ![Never Sort By Color - Органайзер ящиков](docs/screenshots/cover_wide.png)
 
 ## Скачать
 
-- **Таблица Cheat Engine (`NeverSortByColor-CheatTable-RU-v1.0.zip`) и стартовое сохранение (`NeverSortByColor-Save-RU-v1.0.zip`)** - открыты сразу в [GitHub Releases v1.0.0](https://github.com/neoru-droid/never-sort-by-color-mod-ru/releases/tag/v1.0.0).
-- **Полное внутриигровое мод-меню «Органайзер ящиков» (`NeverSortByColor-Trainer-RU-v1.0.zip`, Windows + Steam Deck / Linux + macOS)** - открыто в [GitHub Releases](https://github.com/neoru-droid/never-sort-by-color-mod-ru/releases) и на [Boosty](https://boosty.to/cd_tixo/posts/da45b6f7-8970-4a88-a992-47f2f36079d8).
+- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.github.io/games/never-sort-by-color/)**
+- Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/never-sort-by-color-mod-ru/releases/latest)
+- Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/da45b6f7-8970-4a88-a992-47f2f36079d8) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ## Что внутри
 
@@ -63,7 +69,7 @@ VirusTotal: [0/67](https://www.virustotal.com/gui/file/57e15e7f85f0ee822d2deeb67
 
 ## Установка
 
-- **Windows:** закройте игру, распакуйте `NeverSortByColor-Trainer-RU-v1.0.zip` и запустите `NeverSortByColor-Trainer.bat (0 .exe)`. Для удаления запустите установщик снова и нажмите «Удалить мод-меню».
+- **Windows:** закройте игру, распакуйте `NeverSortByColor-Trainer-RU-v1.0.zip` и запустите `NeverSortByColor-Trainer.bat`. Для удаления запустите установщик снова и нажмите «Удалить мод-меню».
 - **Steam Deck / Linux:** распакуйте архив и выполните `sh install-steamdeck.sh`.
 - **macOS:** распакуйте архив и запустите `install-macos.command`.
 - **Сохранение:** скопируйте `save_1.nsbc` в `Документы\My Games\Never Sort By Color\` (Windows), `~/.config/unity3d/Legend Studio/Never Sort By Color/` (Steam Deck / Linux) или `~/Library/Application Support/Legend Studio/Never Sort By Color/` (macOS) и выберите слот через «Продолжить» или «Загрузить».
